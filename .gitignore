@@ -17,3 +17,7 @@ Thumbs.db
 
 # Logs
 *.log
+.logs/
+
+# Frontend local artifacts
+frontend/.cache/

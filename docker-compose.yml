@@ -1,0 +1,32 @@
+services:
+  mariadb:
+    image: mariadb:11.4
+    container_name: perfulandia-mariadb
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: perfulandia
+      MARIADB_USER: perfulandia
+      MARIADB_PASSWORD: perfulandia
+      MARIADB_ROOT_PASSWORD: perfulandia_root
+    ports:
+      - "3306:3306"
+    volumes:
+      - perfulandia-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  adminer:
+    image: adminer:4
+    container_name: perfulandia-adminer
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    depends_on:
+      mariadb:
+        condition: service_healthy
+
+volumes:
+  perfulandia-db:

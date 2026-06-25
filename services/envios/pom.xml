@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
@@ -8,11 +8,11 @@
         <version>3.2.5</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.personas</groupId>
-    <artifactId>personas-api-spring-boot</artifactId>
+    <groupId>com.perfulandia</groupId>
+    <artifactId>perfulandia-envios-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>personas-api-spring-boot</name>
-    <description>Demo project for Spring Boot</description>
+    <name>perfulandia-envios-service</name>
+    <description>Servicio de envios de Perfulandia</description>
     <url/>
     <licenses>
         <license/>
@@ -45,7 +45,7 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- JUnit Jupiter (explícito para mayor claridad) -->
+        <!-- JUnit Jupiter (explÃ­cito para mayor claridad) -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter-engine</artifactId>
@@ -142,7 +142,7 @@
                         <path>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <version>1.18.34</version> <!-- Usa la última versión compatible -->
+                            <version>1.18.38</version> <!-- Usa la Ãºltima versiÃ³n compatible -->
                         </path>
                     </annotationProcessorPaths>
                     <release>${java.version}</release>
@@ -152,3 +152,4 @@
     </build>
 
 </project>
+

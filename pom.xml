@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.perfulandia</groupId>
+    <artifactId>perfulandia-platform</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <name>Perfulandia Platform</name>
+    <description>Sistema comercial Perfulandia con frontend administrativo y backend de microservicios.</description>
+
+    <modules>
+        <module>api-gateway</module>
+        <module>services/clientes</module>
+        <module>services/productos</module>
+        <module>services/inventario</module>
+        <module>services/ventas</module>
+        <module>services/envios</module>
+        <module>services/vendedores</module>
+        <module>services/gestion-usuarios</module>
+        <module>services/reportes</module>
+        <module>services/soporte-ticket</module>
+    </modules>
+</project>

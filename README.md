@@ -1,11 +1,20 @@
-# Perfulandia Backend
+# Perfulandia
 
-Backend academico basado en microservicios para un sistema comercial de Perfulandia. El proyecto agrupa APIs de clientes, productos, inventario, ventas, envios, vendedores, gestion de usuarios, reportes, soporte y API Gateway.
+Sistema comercial para administrar ventas, clientes, productos, inventario, envios y soporte de Perfulandia.
 
-## Modulos
+El proyecto esta organizado como una plataforma completa:
+
+- `frontend/`: panel administrativo funcional en HTML, CSS y JavaScript.
+- `api-gateway/`: gateway con autenticacion JWT y rutas proxy.
+- `services/`: microservicios Spring Boot por dominio.
+- `docs/`: arquitectura y endpoints principales.
+- `docker-compose.yml`: base de datos MariaDB y Adminer para desarrollo local.
+
+## Vista general
 
 ```text
-perfulandia-backend/
+perfulandia/
+  frontend/
   api-gateway/
   services/
     clientes/
@@ -17,43 +26,98 @@ perfulandia-backend/
     gestion-usuarios/
     reportes/
     soporte-ticket/
+  docs/
 ```
 
 ## Funcionalidades
 
-- Gestion de clientes y usuarios.
+- Dashboard comercial con ventas, stock, envios y tickets.
 - Catalogo de productos.
-- Control de inventario.
-- Registro de ventas.
-- Gestion de envios.
-- Gestion de vendedores.
-- Reportes.
-- Tickets de soporte.
-- API Gateway para centralizar acceso a servicios.
+- Registro de clientes.
+- Registro de ventas con descuento de stock.
+- Seguimiento de inventario.
+- Seguimiento de envios.
+- Gestion de tickets de soporte.
+- Backend en microservicios con API Gateway.
+- Configuracion local con MariaDB.
 
 ## Tecnologias
 
-- Java
+- Java 17
 - Spring Boot
 - Spring Data JPA
 - Spring Security
+- JWT
 - Maven
 - MariaDB
-- Swagger/OpenAPI en varios servicios
-- JUnit y Mockito en servicios con pruebas
+- HTML, CSS y JavaScript
+- Docker Compose
 
-## Notas de consolidacion
+## Ejecutar frontend
 
-Los servicios estaban originalmente en repositorios separados. Se consolidaron en un solo repositorio para que el proyecto se entienda como un sistema completo.
+El frontend no necesita instalacion. Abre este archivo en el navegador:
 
-Algunos servicios conservan nombres internos heredados de los proyectos originales. Antes de usar este proyecto como demo ejecutable, conviene revisar:
+```text
+frontend/index.html
+```
 
-- Puertos duplicados.
-- Nombres de `artifactId`.
-- Conexion a base de datos.
-- Variables de entorno.
-- Un `docker-compose.yml` principal.
+La interfaz funciona con datos locales persistidos en el navegador. Esto permite revisar el flujo completo de la aplicacion aunque el backend no este levantado.
 
-## Estado
+## Ejecutar backend
 
-Proyecto academico en proceso de limpieza para portafolio.
+Requisitos:
+
+- Java 17
+- Docker Desktop
+- PowerShell
+
+Levantar base de datos y servicios:
+
+```powershell
+cd .\perfulandia
+.\scripts\start-backend.ps1
+```
+
+Detener servicios:
+
+```powershell
+.\scripts\stop-backend.ps1
+```
+
+Adminer queda disponible en:
+
+```text
+http://localhost:8080
+```
+
+API Gateway:
+
+```text
+http://localhost:8888
+```
+
+## Puertos
+
+| Modulo | Puerto |
+| --- | ---: |
+| API Gateway | 8888 |
+| Clientes | 8081 |
+| Productos | 8082 |
+| Inventario | 8083 |
+| Ventas | 8084 |
+| Envios | 8085 |
+| Vendedores | 8086 |
+| Gestion de usuarios | 8087 |
+| Reportes | 8088 |
+| Soporte | 8089 |
+| Adminer | 8080 |
+| MariaDB | 3306 |
+
+## Documentacion
+
+- [Arquitectura](docs/architecture.md)
+- [Endpoints principales](docs/api-endpoints.md)
+
+## Notas
+
+Los microservicios venian de repositorios separados y fueron consolidados en una sola plataforma para que el proyecto se pueda revisar como una aplicacion completa.

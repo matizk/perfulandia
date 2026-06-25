@@ -9,11 +9,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 		
 	</parent>
-	<groupId>com.api</groupId>
-	<artifactId>vendedores-api-spring-boot</artifactId>
+	<groupId>com.perfulandia</groupId>
+	<artifactId>perfulandia-vendedores-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>vendedores-api-spring-boot</name>
-	<description>Demo project for Spring Boot</description>
+	<name>perfulandia-vendedores-service</name>
+	<description>Servicio de vendedores de Perfulandia</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -45,7 +45,7 @@
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.30</version> <!-- O la última disponible -->
+            <version>1.18.38</version>
             <scope>provided</scope>
         </dependency>
 

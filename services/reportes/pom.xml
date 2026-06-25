@@ -8,11 +8,11 @@
 		<version>3.5.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.api</groupId>
-	<artifactId>reportes-api-spring-boot</artifactId>
+	<groupId>com.perfulandia</groupId>
+	<artifactId>perfulandia-reportes-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>reportes-api-spring-boot</name>
-	<description>Demo project for Spring Boot</description>
+	<name>perfulandia-reportes-service</name>
+	<description>Servicio de reportes de Perfulandia</description>
 	<url/>
 	<licenses>
 		<license/>

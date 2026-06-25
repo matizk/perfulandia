@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Perfulandia</title>
+    <link rel="icon" href="assets/perfulandia-logo.svg">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#dashboard" data-view="dashboard">
+          <img src="assets/perfulandia-logo.svg" alt="Perfulandia">
+          <span>
+            <strong>Perfulandia</strong>
+            <small>Gestion comercial</small>
+          </span>
+        </a>
+
+        <nav class="nav-list" aria-label="Modulos">
+          <button class="nav-item active" data-view="dashboard">Dashboard</button>
+          <button class="nav-item" data-view="catalog">Catalogo</button>
+          <button class="nav-item" data-view="customers">Clientes</button>
+          <button class="nav-item" data-view="sales">Ventas</button>
+          <button class="nav-item" data-view="inventory">Inventario</button>
+          <button class="nav-item" data-view="shipments">Envios</button>
+          <button class="nav-item" data-view="support">Soporte</button>
+          <button class="nav-item" data-view="integration">API</button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="status-dot"></span>
+          <span>Datos locales activos</span>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Sistema comercial</p>
+            <h1 id="page-title">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="secondary" id="reset-data">Restaurar datos</button>
+            <button class="primary" data-view="sales">Nueva venta</button>
+          </div>
+        </header>
+
+        <section id="view-root" class="view-root" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

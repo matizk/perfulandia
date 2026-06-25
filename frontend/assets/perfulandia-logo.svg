@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Perfulandia">
+  <rect width="160" height="160" rx="28" fill="#12343b"/>
+  <path d="M48 118V42h42c18 0 30 11 30 28 0 18-12 29-30 29H70v19H48Zm22-39h18c7 0 11-4 11-10s-4-10-11-10H70v20Z" fill="#f8f3e9"/>
+  <path d="M43 124h74" stroke="#d6a84f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="116" cy="45" r="10" fill="#4f9d8f"/>
+</svg>

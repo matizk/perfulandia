@@ -8,11 +8,11 @@
         <version>3.5.0</version>
         <relativePath/> 
     </parent>
-    <groupId>com.api</groupId>
-    <artifactId>ventas-api-spring-boot</artifactId>
+    <groupId>com.perfulandia</groupId>
+    <artifactId>perfulandia-soporte-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>ventas-api-spring-boot</name>
-    <description>Demo project for Spring Boot</description>
+    <name>perfulandia-soporte-service</name>
+    <description>Servicio de soporte de Perfulandia</description>
     
 
     <properties>
@@ -39,7 +39,7 @@
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
-            <version>1.18.30</version> 
+            <version>1.18.38</version> 
             <scope>provided</scope>
         </dependency>
 

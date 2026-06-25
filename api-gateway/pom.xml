@@ -8,11 +8,11 @@
 		<version>3.4.5</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.personas</groupId>
-	<artifactId>personas-api-spring-boot</artifactId>
+	<groupId>com.perfulandia</groupId>
+	<artifactId>perfulandia-api-gateway</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>personas-api-spring-boot</name>
-	<description>Demo project for Spring Boot</description>
+	<name>perfulandia-api-gateway</name>
+	<description>API Gateway del sistema Perfulandia</description>
 	<url/>
 	<licenses>
 		<license/>

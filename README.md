@@ -117,7 +117,3 @@ http://localhost:8888
 
 - [Arquitectura](docs/architecture.md)
 - [Endpoints principales](docs/api-endpoints.md)
-
-## Notas
-
-Los microservicios venian de repositorios separados y fueron consolidados en una sola plataforma para que el proyecto se pueda revisar como una aplicacion completa.

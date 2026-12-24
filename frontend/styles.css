@@ -398,6 +398,14 @@ button:focus-visible {
   padding: 18px;
 }
 
+.panel table {
+  min-width: 0;
+}
+
+.panel {
+  overflow-x: auto;
+}
+
 @media (max-width: 1024px) {
   .app-shell,
   .content-grid,

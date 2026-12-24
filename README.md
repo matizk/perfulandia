@@ -10,6 +10,8 @@ El proyecto esta organizado como una plataforma completa:
 - `docs/`: arquitectura y endpoints principales.
 - `docker-compose.yml`: base de datos MariaDB y Adminer para desarrollo local.
 
+![Panel de Perfulandia](docs/img/dashboard.png)
+
 ## Vista general
 
 ```text
@@ -112,6 +114,14 @@ http://localhost:8888
 | Soporte | 8089 |
 | Adminer | 8080 |
 | MariaDB | 3306 |
+
+## Pruebas
+
+```powershell
+mvn verify
+```
+
+Las pruebas usan una base H2 en memoria, por lo que no necesitan MariaDB. GitHub Actions las ejecuta en cada cambio.
 
 ## Documentacion
 

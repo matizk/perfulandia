@@ -1,10 +1,10 @@
-package com.personas.personas_api_spring_boot;
+package com.gateway;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class PersonasApiSpringBootApplicationTests {
+class AuthApiSpringBootApplicationTests {
 
 	@Test
 	void contextLoads() {
